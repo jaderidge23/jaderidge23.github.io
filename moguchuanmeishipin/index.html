@@ -1,0 +1,861 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蘑菇传媒视频_短视频内容制作平台_品牌影像创意服务</title>
+<meta name="description" content="蘑菇传媒视频是专注品牌影像与短视频内容制作的创意平台，提供宣传片、微短剧、直播电商、视觉包装与内容分发服务，用镜头讲述真实而有温度的品牌故事。">
+<meta name="keywords" content="蘑菇传媒视频,短视频制作,品牌宣传片,微短剧,内容营销,视觉创意">
+<meta name="theme-color" content="#1f4e5f">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "蘑菇传媒视频",
+  "alternateName": "蘑菇传媒",
+  "url": "https://www.mushroom-media.example",
+  "description": "蘑菇传媒视频专注品牌影像与短视频内容制作，涵盖宣传片、微短剧、直播电商与视觉包装。",
+  "foundingDate": "2016-04-18",
+  "areaServed": "CN",
+  "knowsAbout": ["短视频制作", "品牌宣传片", "微短剧", "直播电商", "视觉包装"],
+  "slogan": "用镜头讲好每一个品牌故事"
+}
+</script>
+<style>
+:root{
+  --brand:#1f4e5f;
+  --brand-2:#2f7d8f;
+  --accent:#e6a13c;
+  --accent-soft:#f6d9a4;
+  --ink:#17313a;
+  --muted:#5a737c;
+  --line:#d9e5e8;
+  --bg:#f4f9fa;
+  --bg-2:#eaf3f5;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,49,58,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{color:var(--accent);outline:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent-soft);outline-offset:2px}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+section{padding:clamp(44px,6vw,84px) 0}
+h1,h2,h3{line-height:1.3;font-weight:700;letter-spacing:.01em}
+h1{font-size:clamp(1.7rem,3.4vw,2.9rem)}
+h2{font-size:clamp(1.35rem,2.4vw,2.05rem);margin-bottom:.6em}
+h3{font-size:clamp(1.05rem,1.5vw,1.25rem);margin-bottom:.5em}
+p{margin-bottom:1em}
+.lead{color:var(--muted);font-size:clamp(1rem,1.3vw,1.12rem);max-width:60ch}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--brand-2);
+  background:var(--bg-2);border:1px solid var(--line);
+  padding:.28em .9em;border-radius:999px;margin-bottom:.9em;font-weight:600;
+}
+.btn{
+  display:inline-flex;align-items:center;gap:.5em;cursor:pointer;
+  border:1px solid transparent;border-radius:999px;
+  padding:.7em 1.6em;font-size:.95rem;font-weight:600;font-family:inherit;
+  transition:transform .2s ease,background .2s ease,color .2s ease,box-shadow .2s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,78,95,.25)}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand-2);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--brand);border-color:var(--brand)}
+.btn-ghost:hover,.btn-ghost:focus{background:var(--brand);color:#fff;transform:translateY(-2px)}
+.btn-accent{background:var(--accent);color:#3a2606}
+.btn-accent:hover,.btn-accent:focus{background:#f2b558;color:#3a2606;transform:translateY(-2px)}
+
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,249,250,.92);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:66px}
+.logo{display:flex;align-items:center;gap:.55em;font-weight:800;font-size:1.12rem;color:var(--brand);letter-spacing:.02em}
+.logo .mark{
+  width:34px;height:34px;border-radius:50% 50% 46% 46%;
+  background:linear-gradient(140deg,var(--brand-2),var(--brand));
+  position:relative;flex:0 0 auto;
+}
+.logo .mark::after{
+  content:"";position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);
+  width:14px;height:9px;border-radius:50% 50% 0 0;background:var(--accent-soft);
+}
+nav.main ul{display:flex;list-style:none;gap:clamp(10px,1.6vw,26px);align-items:center}
+nav.main a{font-size:.94rem;font-weight:600;color:var(--ink);position:relative;padding:.35em 0}
+nav.main a::after{
+  content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;
+  background:var(--accent);transition:right .25s ease;
+}
+nav.main a:hover::after,nav.main a:focus::after{right:0}
+.nav-tools{display:flex;align-items:center;gap:10px}
+.icon-btn{
+  width:40px;height:40px;border-radius:50%;border:1px solid var(--line);
+  background:var(--card);color:var(--brand);cursor:pointer;
+  display:grid;place-items:center;font-size:1rem;
+  transition:background .2s,color .2s,transform .2s;
+}
+.icon-btn:hover{background:var(--brand);color:#fff;transform:translateY(-2px)}
+.burger{display:none}
+.mobile-panel{
+  display:none;border-top:1px solid var(--line);
+  background:var(--card);padding:14px 0 20px;
+}
+.mobile-panel.open{display:block;animation:slideDown .28s ease}
+@keyframes slideDown{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+.mobile-panel ul{list-style:none;display:grid;gap:4px}
+.mobile-panel a{display:block;padding:.7em .4em;border-radius:10px;font-weight:600;color:var(--ink)}
+.mobile-panel a:hover{background:var(--bg-2);color:var(--brand)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 520px at 82% -10%,rgba(230,161,60,.20),transparent 62%),
+    radial-gradient(900px 480px at 6% 110%,rgba(47,125,143,.22),transparent 60%),
+    linear-gradient(180deg,var(--bg-2),var(--bg));
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(22px,4vw,54px);
+  align-items:center;
+}
+.hero h1 span{color:var(--brand-2)}
+.hero .lead{margin-top:1em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:1.6em}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:2.2em;max-width:460px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.8em .9em;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:clamp(1.15rem,2vw,1.5rem);color:var(--brand)}
+.stat small{color:var(--muted);font-size:.78rem;letter-spacing:.04em}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:0 22px 50px rgba(23,49,58,.22);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:-10px;bottom:-14px;background:var(--card);
+  border:1px solid var(--line);border-radius:14px;padding:.7em 1.1em;
+  box-shadow:var(--shadow);font-size:.84rem;color:var(--brand);font-weight:700;
+}
+.hero-badge span{display:block;font-size:.72rem;color:var(--muted);font-weight:500}
+
+/* ---------- generic cards ---------- */
+.grid{display:grid;gap:clamp(14px,2vw,24px)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(18px,2.2vw,26px);box-shadow:var(--shadow);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(23,49,58,.16);border-color:var(--brand-2)}
+.card .num{font-size:.78rem;font-weight:700;letter-spacing:.14em;color:var(--accent)}
+.card p:last-child{margin-bottom:0}
+.card p{color:var(--muted)}
+
+/* ---------- works ---------- */
+.filter-tabs{display:flex;flex-wrap:wrap;gap:10px;margin:1.4em 0 1.8em}
+.tab{
+  cursor:pointer;font-family:inherit;font-size:.88rem;font-weight:600;
+  padding:.5em 1.2em;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);color:var(--muted);transition:all .2s ease;
+}
+.tab:hover{border-color:var(--brand-2);color:var(--brand)}
+.tab.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.work{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .25s ease,box-shadow .25s ease;display:flex;flex-direction:column;
+}
+.work:hover{transform:translateY(-6px);box-shadow:0 20px 44px rgba(23,49,58,.18)}
+.work figure{position:relative;overflow:hidden;aspect-ratio:16/10;background:var(--bg-2)}
+.work img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.work:hover img{transform:scale(1.06)}
+.work .tagline{
+  position:absolute;left:12px;top:12px;background:rgba(31,78,95,.88);color:#fff;
+  font-size:.72rem;letter-spacing:.08em;padding:.3em .8em;border-radius:999px;
+}
+.work-body{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
+.work-body h3{margin-bottom:.3em}
+.work-body p{font-size:.9rem;color:var(--muted);flex:1}
+.work-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.8em;margin-top:.6em}
+.like-btn{
+  border:1px solid var(--line);background:var(--bg);color:var(--muted);
+  font-family:inherit;font-size:.8rem;font-weight:600;cursor:pointer;
+  border-radius:999px;padding:.32em .9em;display:inline-flex;align-items:center;gap:.4em;
+  transition:all .2s ease;
+}
+.like-btn:hover{color:var(--brand);border-color:var(--brand-2)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#7a4d05}
+.hidden-work{display:none!important}
+
+/* ---------- services list ---------- */
+.service-row{
+  display:grid;grid-template-columns:88px 1fr;gap:18px;align-items:start;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(18px,2.2vw,26px);box-shadow:var(--shadow);
+  transition:transform .25s ease,border-color .25s ease;
+}
+.service-row:hover{transform:translateX(6px);border-color:var(--brand-2)}
+.service-row .idx{
+  font-size:1.6rem;font-weight:800;color:var(--brand-2);
+  width:66px;height:66px;border-radius:50%;background:var(--bg-2);
+  display:grid;place-items:center;border:1px solid var(--line);
+}
+
+/* ---------- process ---------- */
+.process{background:linear-gradient(180deg,var(--card),var(--bg-2));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,2vw,22px);counter-reset:step;margin-top:1.6em}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(16px,2vw,24px);position:relative;
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:.78rem;font-weight:800;letter-spacing:.1em;color:var(--accent);
+  display:block;margin-bottom:.6em;
+}
+.step h3{font-size:1.02rem}
+.step p{font-size:.88rem;color:var(--muted);margin-bottom:0}
+
+/* ---------- insight ---------- */
+.insight-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:clamp(18px,3vw,30px)}
+.article-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(18px,2.4vw,30px);box-shadow:var(--shadow)}
+.article-card .meta{font-size:.78rem;color:var(--muted);letter-spacing:.06em;margin-bottom:.5em}
+.insight-list{display:grid;gap:12px}
+.insight-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:14px 16px;color:var(--ink);font-weight:600;font-size:.92rem;
+  transition:all .2s ease;display:block;
+}
+.insight-item:hover{border-color:var(--brand-2);background:var(--bg-2);transform:translateX(4px)}
+.insight-item small{display:block;font-weight:400;color:var(--muted);font-size:.78rem;margin-top:.2em}
+mark{background:var(--accent-soft);color:#5c3a05;padding:0 .18em;border-radius:3px}
+
+/* ---------- faq ---------- */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden;transition:border-color .2s}
+.faq-item.open{border-color:var(--brand-2)}
+.faq-q{
+  width:100%;text-align:left;font-family:inherit;font-size:.98rem;font-weight:700;color:var(--ink);
+  background:transparent;border:0;cursor:pointer;padding:1em 3em 1em 1.2em;position:relative;
+}
+.faq-q::after{
+  content:"+";position:absolute;right:1.1em;top:50%;transform:translateY(-50%);
+  font-size:1.3rem;font-weight:400;color:var(--brand-2);transition:transform .25s ease;
+}
+.faq-item.open .faq-q::after{transform:translateY(-50%) rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2em}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1em}
+.faq-a p{font-size:.92rem;color:var(--muted);margin:0}
+
+/* ---------- cta ---------- */
+.cta{
+  background:
+    radial-gradient(700px 340px at 88% 0%,rgba(230,161,60,.28),transparent 60%),
+    linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;border-radius:22px;padding:clamp(26px,4vw,52px);
+  display:grid;grid-template-columns:1.3fr 1fr;gap:24px;align-items:center;
+  box-shadow:0 22px 50px rgba(31,78,95,.28);
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.86);margin-bottom:0}
+.cta-form{display:grid;gap:10px}
+.cta-form input{
+  width:100%;padding:.8em 1em;border-radius:10px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-family:inherit;font-size:.92rem;
+}
+.cta-form input::placeholder{color:rgba(255,255,255,.7)}
+.cta-form input:focus{outline:2px solid var(--accent-soft);border-color:transparent}
+
+/* ---------- footer ---------- */
+footer.site{background:#11262d;color:#c8d8dc;padding:clamp(36px,5vw,60px) 0 26px;margin-top:0}
+footer.site a{color:#c8d8dc}
+footer.site a:hover{color:var(--accent-soft)}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:clamp(18px,3vw,34px)}
+.foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.7em}
+.foot-grid ul{list-style:none;display:grid;gap:.45em;font-size:.9rem}
+.foot-brand p{font-size:.88rem;color:#9db4ba;max-width:34ch}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2em;padding-top:1.2em;font-size:.8rem;color:#8ba6ad;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.to-top{
+  position:fixed;right:18px;bottom:18px;z-index:70;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:var(--brand);color:#fff;cursor:pointer;
+  display:grid;place-items:center;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .3s ease;
+}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover{background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#11262d;color:#fff;padding:.7em 1.4em;border-radius:999px;
+  font-size:.88rem;z-index:90;opacity:0;visibility:hidden;transition:all .3s ease;
+  box-shadow:0 10px 28px rgba(0,0,0,.3);max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .hero-visual img{aspect-ratio:16/10}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .insight-grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main{display:none}
+  .burger{display:grid}
+  .g3,.g2{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(3,1fr);gap:8px}
+  .stat{padding:.6em}
+  .hero-badge{left:8px;bottom:-10px}
+  .service-row{grid-template-columns:1fr;gap:10px}
+  .service-row .idx{width:52px;height:52px;font-size:1.25rem}
+}
+@media (max-width:520px){
+  .g4{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <div class="nav-bar">
+      <a class="logo" href="#top" aria-label="蘑菇传媒视频首页">
+        <span class="mark" aria-hidden="true"></span>
+        <span>蘑菇传媒视频</span>
+      </a>
+      <nav class="main" aria-label="主导航">
+        <ul>
+          <li><a href="#works">作品案例</a></li>
+          <li><a href="#services">服务能力</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#insight">行业观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">合作咨询</a></li>
+        </ul>
+      </nav>
+      <div class="nav-tools">
+        <button class="icon-btn share-top" type="button" aria-label="复制本页链接" title="复制链接">⧉</button>
+        <button class="icon-btn burger" id="burger" type="button" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mobilePanel">☰</button>
+      </div>
+    </div>
+    <div class="mobile-panel" id="mobilePanel">
+      <ul>
+        <li><a href="#works">作品案例</a></li>
+        <li><a href="#services">服务能力</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#insight">行业观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作咨询</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">品牌影像 · 内容制作</span>
+          <h1 id="heroTitle">蘑菇传媒视频，让每一段<span>品牌故事</span>都有被看见的理由</h1>
+          <p class="lead">我们是一支以导演、编导、摄影、后期与内容运营组成的影像团队，专注蘑菇传媒视频的品牌内容生产：从一支三十秒的短视频，到一部完整的企业宣传片，用克制的镜头语言与真诚的叙事，把品牌价值讲清楚、讲动人。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#works">查看代表作品</a>
+            <a class="btn btn-ghost" href="#contact">预约内容沟通</a>
+          </div>
+          <div class="stats" aria-label="团队数据">
+            <div class="stat"><b>9 年</b><small>影像制作经验</small></div>
+            <div class="stat"><b>460+</b><small>交付视频项目</small></div>
+            <div class="stat"><b>32 个</b><small>行业内容样本</small></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1000&q=80" alt="蘑菇传媒视频创作团队在拍摄现场调试摄影器材" loading="eager" width="1000" height="750">
+          <div class="hero-badge">一线拍摄现场<span>蘑菇传媒视频 · 影像工作日常</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <span class="eyebrow">服务能力</span>
+      <h2 id="servicesTitle">围绕内容生命周期的六项核心能力</h2>
+      <p class="lead">蘑菇传媒视频并不把制作看作一次性的交付，而是把策划、拍摄、后期、分发与复盘串成一条完整链路，让内容在真实场景中持续产生价值。</p>
+      <div class="grid" style="margin-top:1.8em">
+        <div class="service-row">
+          <div class="idx" aria-hidden="true">01</div>
+          <div>
+            <h3>品牌宣传片与形象片</h3>
+            <p>从企业年度形象片、产品发布片到城市与园区纪实，蘑菇传媒视频以调研先行，梳理品牌的关键叙事线索，再以分镜脚本落地。我们更在意观众看完之后记住了什么，而非画面有多华丽。成片适配官网、展会、招商与年度汇报等多场景投放。</p>
+          </div>
+        </div>
+        <div class="service-row">
+          <div class="idx" aria-hidden="true">02</div>
+          <div>
+            <h3>竖屏短视频内容矩阵</h3>
+            <p>针对社交平台的竖屏短视频，蘑菇传媒视频建立了选题库与模板化生产流程，兼顾批量效率与单条质感。人物访谈、场景种草、产品实测、幕后花絮等类型可组合排期，形成稳定的更新节奏与账号辨识度。</p>
+          </div>
+        </div>
+        <div class="service-row">
+          <div class="idx" aria-hidden="true">03</div>
+          <div>
+            <h3>微短剧与品牌剧情内容</h3>
+            <p>当广告开始讲故事，剧情化内容成为品牌与年轻观众沟通的有效方式。蘑菇传媒视频提供从人物设定、分集大纲到拍摄剪辑的一体化微短剧服务，在有限时长内完成情绪铺垫与价值落点，让品牌信息随剧情自然抵达。</p>
+          </div>
+        </div>
+        <div class="service-row">
+          <div class="idx" aria-hidden="true">04</div>
+          <div>
+            <h3>直播电商内容支持</h3>
+            <p>直播不只是架起机位，更需要内容节奏设计。蘑菇传媒视频为品牌直播间提供场景搭建、导播流程、切片短视频二次分发与直播复盘报告，把一场直播的素材价值延长到整周的内容排期中。</p>
+          </div>
+        </div>
+        <div class="service-row">
+          <div class="idx" aria-hidden="true">05</div>
+          <div>
+            <h3>视觉包装与动态设计</h3>
+            <p>片头片尾、栏目包装、字幕系统与动效图形，是内容专业度的隐形门槛。蘑菇传媒视频的后期团队负责统一的视觉规范输出，让不同批次的视频在色彩、字体与节奏上保持一致，累计形成可复用的品牌视觉资产。</p>
+          </div>
+        </div>
+        <div class="service-row">
+          <div class="idx" aria-hidden="true">06</div>
+          <div>
+            <h3>内容策略与数据复盘</h3>
+            <p>每条视频发布后，蘑菇传媒视频会围绕完播率、互动结构与评论语义做一次轻量复盘，把有效经验沉淀进下一轮选题。我们相信稳定的内容策略来自持续的小步迭代，而不是一次性的灵感爆发。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" style="background:var(--bg-2)" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <span class="eyebrow">作品案例</span>
+      <h2 id="worksTitle">蘑菇传媒视频近期代表作品</h2>
+      <p class="lead">以下为团队近两年的部分内容项目，覆盖制造、消费、文旅与公共服务领域。点击标签可筛选查看，点击爱心可为喜欢的作品点赞。</p>
+      <div class="filter-tabs" role="tablist" aria-label="作品类型筛选">
+        <button class="tab active" data-filter="all" role="tab" aria-selected="true">全部作品</button>
+        <button class="tab" data-filter="brand" role="tab" aria-selected="false">品牌宣传片</button>
+        <button class="tab" data-filter="short" role="tab" aria-selected="false">竖屏短视频</button>
+        <button class="tab" data-filter="drama" role="tab" aria-selected="false">微短剧</button>
+        <button class="tab" data-filter="live" role="tab" aria-selected="false">直播切片</button>
+      </div>
+      <div class="grid g3" id="workGrid">
+
+        <article class="work" data-type="brand">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80" alt="蘑菇传媒视频团队用电影机拍摄企业形象片的工作画面" loading="lazy" width="800" height="500">
+            <span class="tagline">品牌宣传片</span>
+          </figure>
+          <div class="work-body">
+            <h3>《慢下来的生产线》</h3>
+            <p>为一家精密制造企业拍摄的年度形象片。摄制组在车间驻场四天，记录员工的手部动作与设备运转细节，用近乎安静的镜头语言呈现制造背后的秩序感。</p>
+            <div class="work-meta">
+              <span>时长 4 分 20 秒</span>
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span class="likes">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-type="short">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=800&q=80" alt="蘑菇传媒视频拍摄竖屏短视频时使用的手机支架与补光灯" loading="lazy" width="800" height="500">
+            <span class="tagline">竖屏短视频</span>
+          </figure>
+          <div class="work-body">
+            <h3>《一杯咖啡的十二个瞬间》</h3>
+            <p>连锁咖啡品牌的季度内容矩阵，共十二条竖屏短片。蘑菇传媒视频以固定机位与自然光记录门店日常，配合人物短访谈，形成可连续更新的内容栏目。</p>
+            <div class="work-meta">
+              <span>共 12 条 · 每条约 30 秒</span>
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span class="likes">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-type="drama">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=80" alt="蘑菇传媒视频微短剧拍摄中的导演监视器与现场灯光" loading="lazy" width="800" height="500">
+            <span class="tagline">微短剧</span>
+          </figure>
+          <div class="work-body">
+            <h3>《回家那条街》六集微短剧</h3>
+            <p>文旅主题品牌微短剧，讲述三位年轻人回到老城区创业的故事。蘑菇传媒视频在实景街区完成拍摄，把城市烟火气与品牌服务自然编织进剧情。</p>
+            <div class="work-meta">
+              <span>共 6 集 · 单集约 3 分钟</span>
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span class="likes">214</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-type="live">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=800&q=80" alt="蘑菇传媒视频直播导播台多机位画面切换设备" loading="lazy" width="800" height="500">
+            <span class="tagline">直播切片</span>
+          </figure>
+          <div class="work-body">
+            <h3>家居家电直播切片计划</h3>
+            <p>为家居品牌搭建直播切片生产流程，蘑菇传媒视频在每场直播后四小时内完成高光片段剪辑，形成次日的短视频素材，提升账号内容密度。</p>
+            <div class="work-meta">
+              <span>单场产出 8-12 条</span>
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span class="likes">73</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-type="brand">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80" alt="蘑菇传媒视频在开放式办公空间拍摄团队协作场景" loading="lazy" width="800" height="500">
+            <span class="tagline">品牌宣传片</span>
+          </figure>
+          <div class="work-body">
+            <h3>《把光留在办公室》</h3>
+            <p>科技公司的雇主品牌片。蘑菇传媒视频用一天时间跟拍三位工程师的日常工作，以固定镜头与时间流逝感呈现团队协作的真实状态，用于校园招聘与人才沟通。</p>
+            <div class="work-meta">
+              <span>时长 3 分 05 秒</span>
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span class="likes">152</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-type="short">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" alt="蘑菇传媒视频拍摄餐饮短视频时的食物摆盘特写" loading="lazy" width="800" height="500">
+            <span class="tagline">竖屏短视频</span>
+          </figure>
+          <div class="work-body">
+            <h3>《一碗面的时间》</h3>
+            <p>餐饮品牌的产品短视频系列，突出食材与手作过程。蘑菇传媒视频采用微距与高速摄影交替，让日常的一碗面在二十秒内拥有完整的节奏感。</p>
+            <div class="work-meta">
+              <span>共 6 条 · 每条 20 秒</span>
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span class="likes">188</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" class="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <span class="eyebrow">制作流程</span>
+      <h2 id="processTitle">四步走完一个蘑菇传媒视频项目</h2>
+      <p class="lead">流程透明是信任的前提。每个阶段都有明确的交付物与确认节点，客户始终知道项目走到了哪一步。</p>
+      <div class="steps">
+        <div class="step">
+          <h3>需求调研与内容策划</h3>
+          <p>了解品牌背景、受众画像与投放场景，输出创意提案与选题清单，确定内容方向后进入脚本阶段。</p>
+        </div>
+        <div class="step">
+          <h3>脚本分镜与筹备</h3>
+          <p>完成分镜脚本、场景勘景、演员与设备清单，明确拍摄排期与预算构成，提前排除执行中的不确定性。</p>
+        </div>
+        <div class="step">
+          <h3>现场拍摄与素材管理</h3>
+          <p>导演、摄影、灯光与制片各司其职，现场同步建立素材归档规范，确保后期调取高效有序。</p>
+        </div>
+        <div class="step">
+          <h3>后期制作与分发复盘</h3>
+          <p>剪辑、调色、混音与字幕包装完成后进行多版本适配，交付后配合投放并提供轻量数据复盘。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="wrap">
+      <span class="eyebrow">行业观察</span>
+      <h2 id="insightTitle">内容创作者笔记</h2>
+      <div class="insight-grid">
+        <article class="article-card">
+          <p class="meta">2026 年 11 月 18 日 · 内容方法论</p>
+          <h3>当“看清一个人”比“看清一个产品”更重要</h3>
+          <p>过去一年，蘑菇传媒视频在承接的三十多个项目里反复验证一件事：观众对广告的耐心在下降，但对真实人物的兴趣在上升。品牌宣传片若只展示产品参数与规模数字，很难在信息流中被停留；而一个具体的人、一段可被理解的工作日常，往往能让画面产生温度。我们在拍摄前通常会增加一个环节——寻找品牌内部最愿意开口的那个人。</p>
+          <p>这不意味着弱化产品。恰恰相反，人物叙事是产品的入口。当观众先认同一个人的认真，再去看他手中的产品，接受度会显著提高。蘑菇传媒视频在多个制造与消费项目中使用这一思路，成片的完播率与转发意愿都有可见变化，这也是我们持续推荐人物先行叙事的原因。</p>
+        </article>
+        <div class="insight-list">
+          <span class="insight-item">竖屏时代的构图与呼吸感<small>2026-10-29 · 拍摄技巧</small></span>
+          <span class="insight-item">微短剧如何在三分钟内完成情绪落点<small>2026-09-12 · 剧情内容</small></span>
+          <span class="insight-item">直播切片不是剪剩余，而是重新叙事<small>2026-08-05 · 直播电商</small></span>
+          <span class="insight-item">调色统一，让品牌视觉有记忆点<small>2026-06-21 · 后期制作</small></span>
+          <span class="insight-item">预算有限时，优先投入在哪三个环节<small>2026-04-14 · 项目经验</small></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:var(--bg-2)" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <span class="eyebrow">常见问题</span>
+      <h2 id="faqTitle">关于蘑菇传媒视频的合作问答</h2>
+      <div style="margin-top:1.6em">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一支品牌宣传片的常规周期是多久？</button>
+          <div class="faq-a"><p>视复杂程度而定。常规企业形象片从策划到交付约四到六周，其中策划脚本约一周、拍摄一到三天、后期两到三周。若涉及多城市取景或大量特效，周期会相应延长，蘑菇传媒视频会在项目启动时给出明确的排期表。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">短视频能否批量生产，质感会不会下降？</button>
+          <div class="faq-a"><p>可以批量，但需要方法论支撑。蘑菇传媒视频会先确定两到三套可复用的视觉模板与叙事结构，再在统一框架内替换选题与人物，既保证更新频率，也维持账号的整体辨识度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">你们是否负责投放与账号运营？</button>
+          <div class="faq-a"><p>蘑菇传媒视频的核心是内容制作与策略建议。投放执行与账号日常运营可与品牌方或合作机构协同完成，我们提供素材适配、标题与封面建议，以及发布后的数据复盘支持。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">拍摄前需要客户准备什么？</button>
+          <div class="faq-a"><p>主要三件事：明确的沟通目标、可协调的场地与人员时间，以及对品牌既有资料的整理。其余如分镜脚本、拍摄清单与设备安排，由蘑菇传媒视频团队负责推进并与客户逐项确认。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">素材版权与交付格式如何约定？</button>
+          <div class="faq-a"><p>成片著作权归属、原始素材使用范围与二次剪辑权限，都会在合同中写明。蘑菇传媒视频默认交付适配官网、社交平台与展会屏的多版本格式，并提供字幕文件与封面图。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="contactTitle">聊聊你的下一个内容计划</h2>
+          <p>无论是一支三十秒的产品短片，还是一部需要长期筹备的品牌影像，蘑菇传媒视频都愿意先听你说说想法。留下联系方式，我们会在一个工作日内回复初步建议。</p>
+        </div>
+        <form class="cta-form" id="contactForm">
+          <input type="text" name="name" placeholder="你的称呼" aria-label="你的称呼" required>
+          <input type="tel" name="phone" placeholder="联系电话或邮箱" aria-label="联系电话或邮箱" required>
+          <button class="btn btn-accent" type="submit">提交合作意向</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h3>蘑菇传媒视频</h3>
+        <p>专注品牌影像与短视频内容制作，用克制的镜头语言与真诚的叙事，帮助品牌把故事讲清楚、讲动人。</p>
+      </div>
+      <div>
+        <h3>内容服务</h3>
+        <ul>
+          <li><a href="#services">品牌宣传片</a></li>
+          <li><a href="#services">竖屏短视频</a></li>
+          <li><a href="#services">微短剧制作</a></li>
+          <li><a href="#services">直播内容支持</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解我们</h3>
+        <ul>
+          <li><a href="#works">作品案例</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#insight">行业观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>商务合作：hello@mushroom-media.example</li>
+          <li>工作时间：周一至周五 10:00 - 19:00</li>
+          <li>内容咨询：<a href="#contact">提交合作意向</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 蘑菇传媒视频 · 品牌影像与内容制作</span>
+      <span>本页内容为品牌展示用途，案例信息整理自团队项目记录。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* ---------- mobile nav ---------- */
+  var burger = document.getElementById('burger');
+  var panel = document.getElementById('mobilePanel');
+  burger.addEventListener('click', function(){
+    var open = panel.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  panel.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      panel.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* ---------- copy link ---------- */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，欢迎分享');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        showToast('页面链接已复制，欢迎分享');
+      }catch(err){
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+    }
+  }
+  var shareTop = document.querySelector('.share-top');
+  if(shareTop){ shareTop.addEventListener('click', copyLink); }
+
+  /* ---------- filter works ---------- */
+  var tabs = document.querySelectorAll('.tab');
+  var works = document.querySelectorAll('#workGrid .work');
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){
+        t.classList.remove('active');
+        t.setAttribute('aria-selected','false');
+      });
+      tab.classList.add('active');
+      tab.setAttribute('aria-selected','true');
+      var f = tab.getAttribute('data-filter');
+      var count = 0;
+      works.forEach(function(w){
+        var match = (f === 'all') || (w.getAttribute('data-type') === f);
+        w.classList.toggle('hidden-work', !match);
+        if(match){ count++; }
+      });
+      showToast('已筛选出 ' + count + ' 个相关作品');
+    });
+  });
+
+  /* ---------- like buttons ---------- */
+  var likeBtns = document.querySelectorAll('.like-btn');
+  likeBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('.likes');
+      var n = parseInt(span.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      span.textContent = liked ? (n + 1) : Math.max(0, n - 1);
+      showToast(liked ? '已点赞，感谢你的喜欢' : '已取消点赞');
+    });
+  });
+
+  /* ---------- FAQ accordion ---------- */
+  var faqItems = document.querySelectorAll('.faq-item');
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- contact form ---------- */
+  var form = document.getElementById('contactForm');
+  if(form){
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var name = form.querySelector('input[name="name"]').value.trim();
+      var contact = form.querySelector('input[name="phone"]').value.trim();
+      if(!name || !contact){
+        showToast('请填写称呼与联系方式');
+        return;
+      }
+      showToast('已收到 ' + name + ' 的合作意向，我们会尽快联系你');
+      form.reset();
+    });
+  }
+
+  /* ---------- back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- smooth anchor focus feedback ---------- */
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(){
+      var id = a.getAttribute('href');
+      if(id && id.length > 1){
+        var target = document.querySelector(id);
+        if(target){
+          target.setAttribute('tabindex','-1');
+          setTimeout(function(){ target.focus({preventScroll:true}); }, 350);
+        }
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
